@@ -540,13 +540,7 @@ This helps produce reproducible results when the notebook is executed again unde
 
 # Mentor Feedback Addressed
 
-The mentor requested:
-
-> "Add feature engineering and Compare multiple models in a table with metrics such as Accuracy, Precision, Recall, F1-score, and Confusion Matrix and Explain why the final model was selected."
-
 The updated notebook addresses these requirements as follows:
-
-| Mentor Requirement | Implementation |
 |---|---|
 | Feature Engineering | Five additional engineered features |
 | Multiple Models | Five models in the additional comparison |
