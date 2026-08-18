@@ -1,0 +1,24 @@
+Category,Encoded Value,Feature
+Female,0,Gender
+Male,1,Gender
+no,0,family_history_with_overweight
+yes,1,family_history_with_overweight
+no,0,FAVC
+yes,1,FAVC
+Always,0,CAEC
+Frequently,1,CAEC
+Sometimes,2,CAEC
+no,3,CAEC
+no,0,SMOKE
+yes,1,SMOKE
+no,0,SCC
+yes,1,SCC
+Always,0,CALC
+Frequently,1,CALC
+Sometimes,2,CALC
+no,3,CALC
+Automobile,0,MTRANS
+Bike,1,MTRANS
+Motorbike,2,MTRANS
+Public_Transportation,3,MTRANS
+Walking,4,MTRANS

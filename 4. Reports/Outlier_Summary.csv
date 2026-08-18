@@ -1,0 +1,9 @@
+Feature,Lower Bound,Upper Bound,Outlier Count,Percentage
+Age,10.79,35.126,167,8.0
+Height,1.421,1.978,1,0.05
+Weight,2.976,171.04,1,0.05
+FCVC,0.5,4.5,0,0.0
+NCP,2.244,3.454,577,27.65
+CH2O,0.278,3.779,0,0.0
+FAF,-2.206,4.008,0,0.0
+TUE,-1.5,2.5,0,0.0

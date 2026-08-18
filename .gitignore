@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python environments
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large datasets
+*.csv
+*.xlsx
+*.xls
+*.txt
+*.zip
+*.tar
+*.gz
+*.tgz
+
+# Trained models
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.sav
+*.pt
+*.pth
+
+# Generated model/output files
+models/
+checkpoints/
+outputs/
+results/
+reports/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Secrets
+.env
+.env.*

@@ -1,0 +1,8 @@
+Step,Status
+Dataset Loaded,Completed
+Target Separated,Completed
+Ordinal Encoding,Completed
+Outlier Review,Completed
+Feature Scaling,Completed
+Train Test Split,Completed
+Feature Selection,Completed

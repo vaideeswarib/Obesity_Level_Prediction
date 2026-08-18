@@ -1,0 +1,9 @@
+Metric,Value
+Model,Gradient Boosting
+Accuracy,0.9809
+Precision,0.9812
+Recall,0.9809
+F1 Score,0.9809
+ROC AUC,0.9993
+MCC,0.9777
+Cohen Kappa,0.9776
